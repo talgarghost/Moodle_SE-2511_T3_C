@@ -1,0 +1,26 @@
+problem,method,approximation,iterations,final_step,residual,status
+P1,Bisection,2.99999999942,32,8.149e-10,4.657e-09,converged
+P1,False position,2.99999999886,42,7.611e-10,9.133e-09,converged
+P1,Fixed-point,3,7,3.713e-13,0.000e+00,converged
+P1,Secant,3,10,1.881e-12,3.553e-15,converged
+P1,Newton,3,6,4.845e-12,1.066e-14,converged
+P1,Muller,3,6,4.441e-16,0.000e+00,converged
+P1,"Muller (4,5,6)",1+2j,10,3.409e-14,3.553e-15,converged
+P2,Bisection,0.257627653889,30,9.313e-10,3.168e-09,converged
+P2,False position,0.257627653058,7,2.949e-10,3.205e-11,converged
+P2,Fixed-point,0.257627653133,16,4.045e-10,3.126e-10,converged
+P2,Secant,0.25762765305,5,2.358e-10,1.110e-16,converged
+P2,Newton,0.25762765305,4,8.941e-13,0.000e+00,converged
+P2,Muller,0.25762765305,4,1.842e-10,0.000e+00,converged
+P3,Bisection,3.00000000035,32,5.821e-10,4.260e-29,converged
+P3,False position,2.92910770855,200,1.670e-04,3.563e-04,max_iter
+P3,Fixed-point,-1.01997411677e+18,5,1.020e+18,1.061e+54,diverged
+P3,Secant,2.9999999976,69,7.783e-10,1.377e-26,converged
+P3,Newton,3.00000000157,51,7.842e-10,3.858e-27,converged
+P3,Muller,3.00000000004-1.94327670479e-09j,64,9.183e-10,7.342e-27,converged
+P4,Bisection,2.99999999965,34,5.821e-10,3.492e-10,converged
+P4,False position,3,6,1.390e-09,0.000e+00,converged
+P4,Fixed-point,3,5,1.010e-09,0.000e+00,converged
+P4,Secant,3,12,9.637e-14,0.000e+00,converged
+P4,Newton,8.59076667195e+20,6,8.591e+20,1.571e+00,diverged
+P4,Muller,5.44012298849e+13,12,5.428e+13,1.571e+00,diverged
